@@ -1,7 +1,7 @@
 {
   "name": "Enieber Cunha da Silva",
   "username": "enieber",
-  "description": "Developer with over 10 years of experience, currently working as Infrastructure Administrator/DevOps with a strong full stack development background. Specialist in Kubernetes, infrastructure automation, CI/CD, and observability. Solid experience in cloud architecture (Azure, AWS, DigitalOcean), container orchestration, and development of custom tooling in Rust, Go, and Python. Previous background in mobile development (Android/Kotlin, React Native), frontend (React, Angular, Vue), and backend (Node.js, PHP, C#).",
+  "description": "CTO and Full Stack Developer with over 10 years of experience, currently leading technical strategy and infrastructure. Specialist in Kubernetes (RKE2/K3s), infrastructure automation (OpenTofu/Terraform/Ansible), CI/CD, and observability. Strong background in developing custom tooling in Rust, Go, and Python. Experienced in cloud architecture (Azure, AWS, DigitalOcean), container orchestration, and full-stack development (React, Node.js, Odoo).",
   "contents": [
     {
       "name": "Blog",
@@ -28,156 +28,165 @@
       "link": "https://www.behance.net/enieber"
     }
   ],
-  "skills": [
-    "js",
-    "java",
-    "typescript",
-    "kotlin",
-    "php",
-    "wordpress",
-    "shopify",
-    "react",
-    "react-native",
-    "nextjs",
-    "cypress",
-    "docker",
-    "docker-compose",
-    "nginx",
-    "nodejs",
-    "linux",
-    "angularjs",
-    "heroku",
-    "github",
-    "gitlab",
-    "aws",
+ "skills": [
     "rust",
-    "vuejs",
-    "nextcloud",
-    "kubernetes",
-    "rancher",
-    "flex",
-    "proxmox",
-    "lxc",
-    "ansible",
     "go",
     "python",
+    "typescript",
+    "javascript",
+    "kubernetes",
+    "rke2",
+    "k3s",
+    "docker",
+    "podman",
+    "proxmox",
+    "lxc",
+    "terraform",
+    "opentofu",
+    "ansible",
+    "azure",
+    "aws",
+    "digitalocean",
+    "postgresql",
     "odoo",
-    "windows",
-    "hardware",
-    "operator-k8s",
-    "postgres"
+    "react",
+    "react-native",
+    "nodejs",
+    "nginx",
+    "gitlab",
+    "github",
+    "graylog",
+    "elasticsearch",
+    "linux",
+    "rancher",
+    "helm",
+    "ci/cd"
   ],
   "experiences": [
-    {
-      "title":"Infraestructure Manager - KMEE",
-      "start": "08/2025",
-      "end": "03/2026",
-      "description": "Kubernetes cluster administration (RKE2 in HA and K3s) and pod monitoring. GitLab self-hosted upgrade (v15 → v18) and CI/CD pipelines across GitLab, GitHub Actions (Azure Container Registry), and Bitbucket (public registry). Odoo deployment on Azure (hardened VM, managed PostgreSQL, Load Balancer, SSL via Front Door) and AWS S3 → Azure Blob Storage migration. On-premise infrastructure with Proxmox (VMs via OpenTofu/Terraform), Docker Compose, Podman on Red Hat, and K8s clusters on DigitalOcean via Rancher. PostgreSQL on Ubuntu VMs with Ansible, standardization of production environments with Autobase and dev/staging with pure Ansible. Observability with Graylog, APM Elasticsearch, and HA Elasticsearch cluster. Custom Rust tooling: deployment monitoring via Rancher and K8s operator for Odoo 14 with automatic rollback (dev/staging). Helm Charts with CI/CD, K8s security policies, Nginx Ingress → Gateway API migration, and cron jobs on Linux/K8s. Procedure documentation via runbooks.",
-      "skills": ["rke2", "k3s", "rancher", "kubernetes", "digital ocean", "postgresql", "python", "odoo", "operator-k8s", "github", "gitlab"]
-    },
-    {
-      "title": "FullStack Developer - PopSolutions",
-      "start": "11/2023",
-      "end": "03/2025",
-      "description": "Developer apps odoo, matainer proxmox infraestructure using lxc e vm. Create automation of infraestructure with python, rust and go",
-      "skills": ["docker", "docker-compose", "lxc", "postgres", "odoo", "proxmox", "python", "go", "rust"]
-    },
-    {
-      "title": "Software Engineer - LibreCode",
+     {
+      "title": "CTO - Fast Think",
       "start": "03/2023",
+      "end": "Present",
+      "description": "Leading technical strategy and development. Developing applications using React Native, Node.js, PHP, Python, and Rust. Maintaining infrastructure with Docker, Docker Compose, and Kubernetes clusters.",
+      "skills": ["rust", "go", "python", "nodejs", "react-native", "kubernetes", "docker"]
+    },
+    {
+      "title": "Infrastructure Specialist - KMEE",
+      "start": "08/2025",
+      "end": "08/2026",
+      "description": "Administration of Kubernetes clusters (RKE2 in HA and K3s) and pod monitoring. Upgraded self-hosted GitLab (v15 → v18) and managed CI/CD pipelines across GitLab, GitHub Actions (Azure Container Registry), and Bitbucket. Deployed Odoo on Azure (hardened VM, managed PostgreSQL, Load Balancer, SSL via Front Door) and migrated AWS S3 to Azure Blob Storage. Managed on-premise infrastructure with Proxmox (VMs via OpenTofu/Terraform), Docker Compose, and Podman on Red Hat. Managed K8s clusters on DigitalOcean via Rancher. Configured PostgreSQL on Ubuntu VMs with Ansible, standardized production environments with Autobase, and dev/staging with pure Ansible. Implemented observability with Graylog, APM Elasticsearch, and HA Elasticsearch cluster. Developed custom Rust tools: deployment monitoring via Rancher and a K8s operator for Odoo 14 with automatic rollback (dev/staging). Managed Helm Charts with CI/CD, K8s security policies, Nginx Ingress to Gateway API migration, and Linux/K8s cron jobs. Documented procedures via runbooks.",
+      "skills": ["rke2", "k3s", "rancher", "kubernetes", "digitalocean", "postgresql", "python", "odoo", "operator-k8s", "github", "gitlab", "azure", "terraform", "opentofu", "ansible", "rust", "graylog"]
+    },
+    {
+       "title": "Full-stack Developer - PopSolutions",
+      "start": "12/2023",
+      "end": "08/2025",
+      "description": "Developed software integrating solutions like Odoo and mobile apps. Created and maintained LXC containers in Proxmox environments. Designed and maintained infrastructure, creating monitoring processes and automations using technologies such as OpenTofu, Rust, and Go.",
+      "skills": ["docker", "lxc", "postgres", "odoo", "proxmox", "python", "go", "rust", "opentofu"]
+    },
+    {
+      "title": "Software Developer - LibreCode",
+      "start": "04/2023",
       "end": "07/2024",
-      "description": "Develop solution to software LibreSign, mantainer services running in Nextcloud with use of docker and docker compose and monitoring using Zabbix. Develop solution to software LibreSign, mantainer services running with Nextcloud.",
-      "skills": ["nextcloud", "vuejs", "php", "github", "docker", "docker-compose", "zabbix"]
+      "description": "Developed solutions for LibreSign software, maintaining services running on Nextcloud using Docker and Docker Compose.",
+      "skills": ["nextcloud", "vuejs", "php", "github", "docker", "docker-compose"]
+    },
+     {
+      "title": "Full Stack Developer - CBYK Consultoria",
+      "start": "06/2023",
+      "end": "11/2023",
+      "description": "Responsible for developing and maintaining systems with direct client access for a bank, using a React Native app and Node.js API with Oracle database.",
+      "skills": ["react-native", "nodejs", "oracle", "typescript"]
     },
     {
       "title": "Frontend Developer - Cognizant",
       "start": "01/2022",
       "end": "03/2023",
       "skills": ["cypress", "react", "cloud", "github"],
-      "description": "Developer frontend aplication with rules of crop science in pharmaceutical company. Using typescript to create microfronends in react connected in Rest api and deployed in Azure cloud."
+      "description": "Developed frontend applications with agro-science rules for a pharmaceutical company. Used TypeScript to create microfrontends connected to Rest APIs and deployed in Azure Cloud."
     },
     {
       "title": "Backend Developer - Cognizant",
       "start": "01/2021",
       "end": "01/2022",
       "skills": ["cypress", "nodejs", "docker", "docker-compose"],
-      "description": "Developer aplication to bot framework to response in Whatsapp chat in telcom company. Using typescript to develop modules with unit test, and e2e test. I started created e2e test automatication using cypress and after I helper the QA of team automate and save in pdf evidencies of e2e test. I developed a cli to help develop and integrate sistems to run using docker-compose in develop evironment."
+      "description": "Developed application modules for a bot framework responding to WhatsApp chats in a telecom company. Used TypeScript for module development with unit and E2E tests. Started E2E test automation using Cypress and helped the QA team automate evidence saving to PDF. Developed a CLI to help developers integrate systems to run using Docker Compose in development environments."
     },
     {
       "title": "Android Developer - Cognizant",
       "start": "05/2020",
       "end": "11/2020",
       "skills": ["android", "kotlin", "gitlab"],
-      "description": "Developer aplication mobile to android plataform using kotlin in bank company. In this project I self-age responsibility to mantainer and develop new features to app using modules android, unit test and acessibility test. The develop need pass to security test and CI/CD pipeline."
+      "description": "Developed application modules for a bot framework responding to WhatsApp chats in a telecom company. Used TypeScript for module development with unit and E2E tests. Started E2E test automation using Cypress and helped the QA team automate evidence saving to PDF. Developed a CLI to help developers integrate systems to run using Docker Compose in development environments."
     },
     {
       "title": "Mobile  Developer - StartSe",
       "start": "09/2019",
       "skills": ["android", "react", "react-native", "aws", "mongodb", "nodejs", "graphql"],
       "end": "02/2020",
-      "description": "Development of a web application that gathers all user data in one place, made in reatjs and authenticated by another application using OAuth. An API made on nodes was also used to capture the data of the logged user. Register and develop an application that allows or uses all products offered by StartSe. Follow courses, events, and missions acquired by the user. Joining an Alumni community ends a mission. Follow news posted on the StartSe platform. This application was developed in react-native using notifications with OneSignal for notifications, to obtain interaction flows in real-time and connected with an API node."
+      "description": "Developed a web application gathering user data using ReactJS and OAuth authentication. Built a Node.js API to capture logged-in user data. Developed a React Native app with OneSignal notifications for real-time interaction flows, connected to the Node API."
     },
     {
       "title": "Lead  Client  App  Developer - EuSouElliot",
       "start": "01/2019",
       "skills": ["react", "react-native", "nodejs"],
       "end": "09/2019",
-      "description": "Development of an initial structure for the creation of the PWA version of the app, to track the transactions made by the app and to monitor the price variation of cryptocurrencies.  This project was done using Reactjs and styled components. Improvement and development of the application, where it was possible to make a purchase and sale of cryptocurrencies, in addition to monitoring your purchases it was possible to view news related to cryptocurrencies. This app used react-native, styled-component and connected to an Rest API."
+      "description": "Developed initial structure for the PWA version of the app to track transactions and monitor cryptocurrency price variations using ReactJS and styled-components. Enhanced the app to allow buying/selling cryptocurrencies and viewing related news using React Native connected to a Rest API."
     },
     {
       "title": "Mobile  Software  Developer - Multiware  Tecnologia",
       "start": "08/2016",
       "skills": ["android", "kotlin", "java", "php"],
       "end": "01/2019",
-      "description": "Initially among the company to improve the Android application, which uses the connection to a specific server for each group of users, it is possible to manage applications, view and renew slips for customers, manage feasibility, manage customer data and view metrics to execute decisions. This application was started in java and was activated again in native mode for use on iOS. It was controlled by redux actions, both the logical part like saving a new ticket in the offline case database and later synchronized  and  the  screen  navigation  part  like  logged in  and  moved. Help  the  team  and  others  to  develop  through  PHP  quick courses,  js  and other  skills. The idea and development of a new product to facilitate the customer of the providers reached by TopSapp to open and monitor a case called problems with services provided by the proven company also facilitates access to the financial part of the payment of debts. This application was made in a native version and was re-approved as a basis to recreate an application for each version when the number of applications published on Google  Play  and  Playstore  was  over  30."
+      "description": "Improved Android application connecting to specific servers for user groups, managing apps, renewing bills, and viewing metrics. Migrated app from Java to native mode for iOS. Helped team develop skills in PHP and JS. Developed a new product for service providers to open and monitor cases, facilitating financial debt payments."
     },
     {
       "title": "Front  End  Developer - JMJ Sistemas  e  Consultoria",
       "start": "01/2016",
       "skills": ["angularjs", "java"],
       "end": " 03/2016",
-      "description": "I joined the company to assist in the development of a web product that scanned the attendance of Unimed plans. In the project there was a Rest API in java and the entire front-end was in angular 1.5."
+      "description": "Assisted in developing a web product scanning Unimed plan attendance. Project featured a Rest API in Java and front-end in Angular 1.5."
     },
     {
       "title": "Front  End  Developer - MBoss Tecnologia",
       "start": "04/2015",
       "skills": ["android", "java", "design"],
       "end":"01/2016",
-      "description": "As a first job in the development software area, I started as a front end developer to create the web part of the ERP made for desktop. Angular 1.5 was used to create the directives and it was for the front end to connect with an API written in Java. After a few months, I started working on the android application where it was possible to track an order and place new orders online or offline. The app was written in java and used libs as a retrofit to connect to the API in Java and SQLite was also used to save data offline."
+      "description": "Started as front-end developer creating the web part of an ERP using Angular 1.5 directives connected to a Java API. Later worked on the Android application for tracking and placing orders online/offline using Java, Retrofit, and SQLite."
     },
     {
       "title": "IT Support - Obone Company",
       "start": "03/2009",
       "skills": ["windows", "hardware"],
       "end": "02/2015",
-      "description": "Clean and manutention in computers and notebooks. Install and re install software. Config services and network."
+      "description": "Computer and notebook repair, formatting, software installation, network and service configuration."
     }
   ],
   "freelances": [
     {
       "title": "Create proxmox connection with odoo",
       "skills": ["odoo", "python", "lxc", "proxmox"],
-      "description": "This project required connect with proxmox api and manager nodes, stores and create lxc container by api"
+      "description": "Connected with Proxmox API to manage nodes, stores, and create LXC containers via API."
     },
     {
       "title": "Contrate Telecon Plan",
       "skills": ["nextjs", "heroku"],
-      "description": "In this project I created an list of plans to select and started contract services of telecon. In this project is possible list plans of company, select the plans, enter with user data and select location to vialbility or not to installation of service selected. This project is build with nextjs, google api, zip api and context api to manage states."
+      "description": "Created a list of plans for selecting and contracting telecon services. Allowed listing plans, entering user data, and checking location viability. Built with Next.js, Google API, Zip API, and Context API."
     },
     {
       "title": "Add In-App Purchase",
       "skills": ["andro", "react-native"],
-      "description": "This project was need add premium content to version the app. The app has created in react-native and my responsability was add purchase in app and make upload to google play store."
+      "description": "Added premium content and in-app purchases to a React Native app and handled upload to Google Play Store."
     },
     {
       "title": "Custon plugin store in Shopify",
       "skills": ["shopify", "github"],
-      "description": "This project was necessary change plugin and fix some bugs the plugin js in store. The store was created using Shopify builder and some plugins and my responsability was create and mantainer some features in store using js and jquery. This project was contracted of agencie of Australian."
+      "description": "Modified plugins and fixed bugs in a Shopify store. Created and maintained features using JS and jQuery for an Australian agency."
     },
     {
       "title": "Connect Wordpress page with custon CRM",
       "skills": ["php", "wordpress", "js"],
-      "description": "This project was necessary add call to CRM when download file and visite pages site. This project used custon plugins in wordpress in php and js."
+      "description": "Added calls to CRM when downloading files and visiting site pages. Used custom WordPress plugins in PHP and JS."
     },
     {
       "title": "Teacher js",
@@ -200,7 +209,7 @@
       "locale": "Federal Institute of Education, Science and Technology by Mato Grosso",
       "title": "Degree Name Computer Technician Field Of Study Software Developer",
       "periodic": "2012 - 2015",
-      "description": "Activities and Societies: I learned a lot about informatics in general. I developed a project at the end of the ﬁrst year of the course to unite all the codes created throughout the year. I participated in Latinoware 2014 and had contact with the world of open source development. At the end of the course we made an institutional website for the computer course and a monograph. The site was developed in Joomla and deployed in a free hosting service. \n I developed some educational and scientiﬁc research projects. Like teaching music using violin and viola. An electronic waste recycling project and I wrote a java code to read barcode."
+      "description": "Learned informatics fundamentals. Developed a project unifying codes created throughout the year. Participated in Latinoware 2014. Developed institutional website in Joomla and wrote monograph. Participated in educational research projects including teaching music using violin/viola and electronic waste recycling."
     }
   ]
 }
